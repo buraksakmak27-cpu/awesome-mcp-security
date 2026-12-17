@@ -223,6 +223,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - (20.02.2026) [Cordum by cordum-io](https://github.com/cordum-io/cordum) - Agent orchestration platform with a native MCP server: a safety kernel evaluates policies before any tool executes, output scanning checks tool results for PII, secrets and prompt injection, and every tool call and policy decision is audited.
 - [MCP Defender - Blocks malicious MCP traffic](https://github.com/MCP-Defender/MCP-Defender)
 - [MCP-Dandan](https://github.com/82ch/MCP-Dandan) - Desktop security tool for real-time monitoring, threat detection, and control of MCP tool invocations.
+- [GateZero Core](https://github.com/gatezero-hq/gatezero) - Apache-2.0 deterministic MCP/A2A security gateway and offline config scanner (`npx gatezero-core scan`) with SHA-256 tool pinning, IFC taint isolation, AES-256-GCM secret vault, and Ed25519-signed audit receipts.
 
 ### Testing & vulnerable labs
 
